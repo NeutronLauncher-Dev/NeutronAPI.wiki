@@ -14,7 +14,7 @@ Next quote in the code:
 ```javascript
 
 var neutron_node=require("neutron_node");
-neutron_node.StartNeutron((Listener,CancelListener,Game)=>{
+neutron_node.StartNeutron((Listener,cancelListener,Game)=>{
     Listener("PlayerMessage",(data)=>{
         Game.ExecCommand(`say ${data.sender}:${data.msg}`);
     });
@@ -36,12 +36,12 @@ function Listener(Event,callback)
 function callback(data)
 //When this event occurs, the callback will be called and the content will be stored in data (type is Object).
 ```
-**2. CancelListener**
+**2. cancelListener**
 
-CancelListener is a function used to cancel the subscription to an event. Its function prototype is as follows:
+cancelListener is a function used to cancel the subscription to an event. Its function prototype is as follows:
 
 ```javascript
-function CancelListener(Event)
+function cancelListener(Event)
 //Event should be a monitored event, passed in as a string.
 ```
 
