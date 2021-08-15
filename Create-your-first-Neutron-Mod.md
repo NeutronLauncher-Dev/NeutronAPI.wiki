@@ -1,15 +1,15 @@
-Neutron Mod is written in Node.js, please ensure that you have the following environment before this:
+Neutron Mod is written in Node.js, please ensure that you have the following environment before creating Mods:
 
-* Node.js ^8.0
+* Node.js ( >= 8.0 )
 * npm
-* An intelligent brain(as CAIMEO)
+* A wise brain
 
 Next, go to the project directory and execute:
 
 ```powershell
 npm i neutron_node
 ```
-Next quote in the code:
+Next, add this part into your code:
 
 ```javascript
 
@@ -22,13 +22,13 @@ neutron_node.StartNeutron((Listener,cancelListener,Game)=>{
 
 ```
 
-In the above, StartNeutron is a function. When the connection between the Neutron plug-in and the main body is opened, the incoming callback function will be executed.
+To explain the script above, StartNeutron is a function. When the connection between Neutron plug-ins and the main program is opened, the incoming callback function will be executed.
 
-The callback function will return three values, Listener, CancelListener and Game.
+The callback function would return three values: `Listener`, `CancelListener` and `Game`.
 
 **1. Listener**
 
-Listener is a function used to subscribe events to the server. Only the subscribed events will be captured. The function prototype is as follows:
+`Listener` is a function to subscribe events from the server. Only the subscribed events would/can be captured. The function prototype as follows:
 
 ```javascript
 function Listener(Event,callback)
@@ -38,7 +38,7 @@ function callback(data)
 ```
 **2. cancelListener**
 
-cancelListener is a function used to cancel the subscription to an event. Its function prototype is as follows:
+`cancelListener` is a function to cancel an 'event subscription'. Its function prototype as follows:
 
 ```javascript
 function cancelListener(Event)
@@ -47,6 +47,6 @@ function cancelListener(Event)
 
 **3. Game**
 
-Game is an object in which the game methods are stored. You can call the functions in this object to modify the game.
+`Game` is an object in where the game methods were stored. You can call functions in this object to modify the game.
 
-For how to use, please refer to the subsequent documents.
+For how to use, go subsequent documents.
