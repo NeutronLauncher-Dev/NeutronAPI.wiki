@@ -24,7 +24,7 @@ neutron_node.StartNeutron((Listener,cancelListener,Game)=>{
 
 To explain the script above, StartNeutron is a function. When the connection between Neutron plug-ins and the main program is opened, the incoming callback function will be executed.
 
-The callback function would return three values: `Listener`, `CancelListener` and `Game`.
+The callback function would return three values: `Listener`, `cancelListener` and `Game`.
 
 **1. Listener**
 
