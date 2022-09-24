@@ -14,7 +14,7 @@ Next, add this part into your code:
 ```javascript
 
 var neutron_node=require("neutron_node");
-neutron_node.StartNeutron((Listener,cancelListener,Game)=>{
+neutron_node.startNeutron((Listener,cancelListener,Game)=>{
     Listener("PlayerMessage",(data)=>{
         Game.ExecCommand(`say ${data.sender}:${data.msg}`);
     });
@@ -22,7 +22,7 @@ neutron_node.StartNeutron((Listener,cancelListener,Game)=>{
 
 ```
 
-To explain the script above, StartNeutron is a function. When the connection between Neutron plug-ins and the main program is opened, the incoming callback function will be executed.
+To explain the script above, `startNeutron` is a function. When the connection between Neutron plug-ins and the main program is opened, the incoming callback function will be executed.
 
 The callback function would return three values: `Listener`, `cancelListener` and `Game`.
 
